@@ -47,7 +47,78 @@ export function ProductArt({ product, kind, className = '', style }: { product?:
  return <svg viewBox="0 0 100 100" className={`product-art ${className}`} style={style} role="img" aria-label={product?.name ?? kind ?? 'Ilustrasi barang'} xmlns="http://www.w3.org/2000/svg"><ellipse cx="50" cy="89" rx="32" ry="5" fill="#29465c" opacity=".07"/><Drawing kind={product?.art ?? kind ?? 'bread'}/></svg>;
 }
 export function KidAvatar({ className = '', cashier = true }: { className?: string; cashier?: boolean }) {
- return <svg viewBox="0 0 100 100" className={className} role="img" aria-label={cashier ? 'Kasir cilik' : 'Pembeli cilik'} xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="49" fill={cashier ? '#ffdf83' : '#dcd2f6'}/><path d="M14 100q0-35 36-35t36 35" fill={cashier ? '#51a9a0' : '#a088cf'}/><path d="m39 70 11 13 12-13" fill="#fff5de"/><path d="M37 83h27v17H37z" fill={cashier ? '#f3b94e' : '#8065b2'}/><path d="M42 61h17v15q-8 8-17 0" fill="#e9ae7e"/><ellipse cx="50" cy="43" rx="26" ry="29" fill="#f5c398"/><path d="M24 45C9 8 57-3 73 20q12 17 1 30l-7-20q-13 8-28-4l-9 23z" fill="#55413a"/><circle cx="40" cy="44" r="2.7" fill="#3e4148"/><circle cx="61" cy="44" r="2.7" fill="#3e4148"/><ellipse cx="33" cy="53" rx="5" ry="3" fill="#ed9c88"/><ellipse cx="68" cy="53" rx="5" ry="3" fill="#ed9c88"/><path d="M43 55q8 10 16-1" fill="#fffaf0" stroke="#a86b5b" strokeWidth="2" strokeLinecap="round"/>{cashier && <><path d="M22 26Q21 6 49 6q27 0 29 20z" fill="#ed9b46"/><path d="M20 25h58q5 8-7 9H28q-13-1-8-9" fill="#f9b957"/><path d="m47 13 3-5 2 5 5 1-4 3 1 5-4-2-5 2 1-5-4-3z" fill="#fff1b5"/></>}</svg>;
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      className={className}
+      role="img"
+      aria-label={cashier ? 'Keranjang kasir cilik' : 'Keranjang pembeli cilik'}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <linearGradient id="basketBody" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#b9efd7" />
+          <stop offset="55%" stopColor="#79cfad" />
+          <stop offset="100%" stopColor="#48a987" />
+        </linearGradient>
+        <linearGradient id="basketHandle" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#a9e8cc" />
+          <stop offset="100%" stopColor="#439c7c" />
+        </linearGradient>
+        <linearGradient id="basketYellow" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#ffe99a" />
+          <stop offset="100%" stopColor="#f5bd50" />
+        </linearGradient>
+        <filter id="basketShadow" x="-30%" y="-30%" width="160%" height="170%">
+          <feDropShadow dx="0" dy="3" stdDeviation="3" floodColor="#397b68" floodOpacity=".22" />
+        </filter>
+      </defs>
+
+      {/* Background */}
+      <circle cx="50" cy="50" r="49" fill={cashier ? '#fff0bd' : '#e1f5e9'} />
+      <ellipse cx="50" cy="88" rx="30" ry="5" fill="#397b68" opacity=".13" />
+
+      {/* Basket handle */}
+      <path d="M29 43 L35 20 Q50 5 65 20 L71 43" fill="none" stroke="#438f75" strokeWidth="8" strokeLinecap="round" />
+      <path d="M29 42 L35 20 Q50 5 65 20 L71 42" fill="none" stroke="url(#basketHandle)" strokeWidth="5" strokeLinecap="round" />
+
+      {/* Groceries */}
+      <g filter="url(#basketShadow)">
+        <circle cx="36" cy="37" r="10" fill="#ffad4f" />
+        <path d="M35 27 Q38 23 41 26" stroke="#6eaa69" strokeWidth="3" fill="none" strokeLinecap="round" />
+        <ellipse cx="31" cy="33" rx="3" ry="5" fill="#ffe0a0" opacity=".7" />
+        <path d="M47 39 Q37 25 47 22 Q55 20 53 34 Q64 22 68 30 Q69 39 54 43Z" fill="#73c783" />
+        <path d="M51 38 Q49 27 53 24" stroke="#b5e9a8" strokeWidth="2" fill="none" />
+        <path d="M48 42 Q62 19 75 29 Q70 45 52 47 Q43 48 39 43" fill="#ffd65f" stroke="#e9b447" strokeWidth="1.5" />
+        <path d="M50 42 Q65 40 72 30" stroke="#fff0a8" strokeWidth="2" fill="none" />
+        <path d="M27 37 L31 29 L43 29 L46 37 L46 53 L27 53Z" fill="#fff9e9" />
+        <path d="M31 29 L34 24 L41 24 L43 29Z" fill="#91c8e8" />
+        <rect x="30" y="39" width="13" height="9" rx="2" fill="#9dd9e9" />
+        <path d="M33 42 Q36 37 39 42 Q39 46 36 46 Q33 46 33 42Z" fill="#fff" />
+        <path d="M65 37 Q58 30 56 40 Q55 51 65 53 Q76 51 74 40 Q71 31 65 37Z" fill="#f18b72" />
+        <path d="M65 36 Q64 31 68 29" stroke="#8baf68" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      </g>
+
+      {/* Basket body */}
+      <g filter="url(#basketShadow)">
+        <path d="M17 43 Q17 39 22 39 H78 Q83 39 83 43 L76 79 Q75 85 69 85 H31 Q25 85 24 79Z" fill="url(#basketBody)" stroke="#419a79" strokeWidth="1.5" />
+        <rect x="16" y="39" width="68" height="9" rx="4.5" fill="#8bd9b7" stroke="#439c7b" strokeWidth="1.5" />
+        <path d="M22 42 H78" stroke="#e0fff0" strokeWidth="2" strokeLinecap="round" />
+        <path d="M25 53 H77 M24 64 H74 M27 75 H72" stroke="#d8f8e8" strokeWidth="2.5" opacity=".85" />
+        <path d="M34 49 L32 80 M46 49 L45 82 M58 49 L59 82 M70 49 L71 80" stroke="#399b78" strokeWidth="2.5" opacity=".45" />
+        <path d="M22 49 L28 77" stroke="#e7fff2" strokeWidth="3" strokeLinecap="round" opacity=".65" />
+        <path d="M77 50 L72 76" stroke="#378f71" strokeWidth="3" strokeLinecap="round" opacity=".3" />
+        <rect x="38" y="56" width="25" height="17" rx="7" fill="url(#basketYellow)" stroke="#e6ad48" strokeWidth="1" />
+        <path d="M50 59 L52.5 64 L58 65 L54 69 L55 72 L50 69 L45 72 L46 67 L42 65 L47.5 64Z" fill="#fffdf0" />
+      </g>
+
+      {/* Decorative sparkles */}
+      <path d="M16 24 L18 29 L23 31 L18 33 L16 38 L14 33 L9 31 L14 29Z" fill="#f5bd50" />
+      <path d="M82 20 L84 24 L88 26 L84 28 L82 32 L80 28 L76 26 L80 24Z" fill="#f4a16b" />
+      <circle cx="83" cy="61" r="2" fill="#fff1a8" />
+      <circle cx="17" cy="69" r="2" fill="#f4a16b" />
+    </svg>
+  );
 }
 export function MarketScene() {
  const bottles = ['#88c4dc','#f1bd59','#e89378','#9fc895','#a894ce'];
