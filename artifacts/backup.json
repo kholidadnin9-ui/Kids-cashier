@@ -1,0 +1,714 @@
+{
+  "version": 3,
+  "products": [
+    {
+      "id": "ksc-item-001",
+      "name": "Roti",
+      "category": "Makanan",
+      "price": 5000,
+      "art": "bread",
+      "color": "#fff0d9",
+      "sku": "KSC-001",
+      "stock": 49
+    },
+    {
+      "id": "ksc-item-002",
+      "name": "Biskuit",
+      "category": "Makanan",
+      "price": 4500,
+      "art": "biscuit",
+      "color": "#ffeadb",
+      "sku": "KSC-002",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-003",
+      "name": "Cokelat",
+      "category": "Makanan",
+      "price": 7500,
+      "art": "chocolate",
+      "color": "#f0e5f9",
+      "sku": "KSC-003",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-004",
+      "name": "Permen",
+      "category": "Makanan",
+      "price": 1000,
+      "art": "candy",
+      "color": "#ffe6ed",
+      "sku": "KSC-004",
+      "stock": 48
+    },
+    {
+      "id": "ksc-item-005",
+      "name": "Mi Instan",
+      "category": "Makanan",
+      "price": 3500,
+      "art": "noodles",
+      "color": "#fff1d7",
+      "sku": "KSC-005",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-006",
+      "name": "Telur",
+      "category": "Makanan",
+      "price": 2000,
+      "art": "eggs",
+      "color": "#f4eedf",
+      "sku": "KSC-006",
+      "stock": 49
+    },
+    {
+      "id": "ksc-item-007",
+      "name": "Beras 1 kg",
+      "category": "Makanan",
+      "price": 12000,
+      "art": "rice",
+      "color": "#e6f2e7",
+      "sku": "KSC-007",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-008",
+      "name": "Makanan Ringan",
+      "category": "Makanan",
+      "price": 5000,
+      "art": "chips",
+      "color": "#fff0ce",
+      "sku": "KSC-008",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-009",
+      "name": "Air Mineral",
+      "category": "Minuman",
+      "price": 3000,
+      "art": "water",
+      "color": "#e4f5ff",
+      "sku": "KSC-009",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-010",
+      "name": "Susu",
+      "category": "Minuman",
+      "price": 6000,
+      "art": "milk",
+      "color": "#e7efff",
+      "sku": "KSC-010",
+      "stock": 48
+    },
+    {
+      "id": "ksc-item-011",
+      "name": "Jus Jeruk",
+      "category": "Minuman",
+      "price": 5000,
+      "art": "juice",
+      "color": "#fff0d6",
+      "sku": "KSC-011",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-012",
+      "name": "Teh Kemasan",
+      "category": "Minuman",
+      "price": 4000,
+      "art": "tea",
+      "color": "#eaf3dc",
+      "sku": "KSC-012",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-013",
+      "name": "Wortel",
+      "category": "Sayur & Buah",
+      "price": 2500,
+      "art": "carrot",
+      "color": "#fff0df",
+      "sku": "KSC-013",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-014",
+      "name": "Bayam",
+      "category": "Sayur & Buah",
+      "price": 3000,
+      "art": "spinach",
+      "color": "#e2f5e9",
+      "sku": "KSC-014",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-015",
+      "name": "Tomat",
+      "category": "Sayur & Buah",
+      "price": 2000,
+      "art": "tomato",
+      "color": "#ffe8e4",
+      "sku": "KSC-015",
+      "stock": 49
+    },
+    {
+      "id": "ksc-item-016",
+      "name": "Kentang",
+      "category": "Sayur & Buah",
+      "price": 3000,
+      "art": "potato",
+      "color": "#f6eedc",
+      "sku": "KSC-016",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-017",
+      "name": "Apel",
+      "category": "Sayur & Buah",
+      "price": 4000,
+      "art": "apple",
+      "color": "#ffe9e5",
+      "sku": "KSC-017",
+      "stock": 49
+    },
+    {
+      "id": "ksc-item-018",
+      "name": "Pisang",
+      "category": "Sayur & Buah",
+      "price": 2500,
+      "art": "banana",
+      "color": "#fff6d4",
+      "sku": "KSC-018",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-019",
+      "name": "Jeruk",
+      "category": "Sayur & Buah",
+      "price": 3500,
+      "art": "orange",
+      "color": "#fff0d9",
+      "sku": "KSC-019",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-020",
+      "name": "Mobil-mobilan",
+      "category": "Mainan",
+      "price": 15000,
+      "art": "car",
+      "color": "#e1f3ff",
+      "sku": "KSC-020",
+      "stock": 49
+    },
+    {
+      "id": "ksc-item-021",
+      "name": "Boneka",
+      "category": "Mainan",
+      "price": 25000,
+      "art": "doll",
+      "color": "#ffe7ef",
+      "sku": "KSC-021",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-022",
+      "name": "Bola",
+      "category": "Mainan",
+      "price": 12000,
+      "art": "ball",
+      "color": "#e3f4ed",
+      "sku": "KSC-022",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-023",
+      "name": "Puzzle",
+      "category": "Mainan",
+      "price": 10000,
+      "art": "puzzle",
+      "color": "#eee6ff",
+      "sku": "KSC-023",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-024",
+      "name": "Balok Susun",
+      "category": "Mainan",
+      "price": 15000,
+      "art": "blocks",
+      "color": "#fff0df",
+      "sku": "KSC-024",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-025",
+      "name": "Buku Tulis Hebat",
+      "category": "Alat Sekolah",
+      "price": 5500,
+      "art": "notebook",
+      "color": "#e4efff",
+      "sku": "KSC-025",
+      "stock": 44
+    },
+    {
+      "id": "ksc-item-026",
+      "name": "Pensil",
+      "category": "Alat Sekolah",
+      "price": 2000,
+      "art": "pencil",
+      "color": "#fff3ce",
+      "sku": "KSC-026",
+      "stock": 39
+    },
+    {
+      "id": "ksc-item-027",
+      "name": "Penghapus",
+      "category": "Alat Sekolah",
+      "price": 1500,
+      "art": "eraser",
+      "color": "#ffe8ef",
+      "sku": "KSC-027",
+      "stock": 48
+    },
+    {
+      "id": "ksc-item-028",
+      "name": "Penggaris",
+      "category": "Alat Sekolah",
+      "price": 3000,
+      "art": "ruler",
+      "color": "#e8f5df",
+      "sku": "KSC-028",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-029",
+      "name": "Pengserut",
+      "category": "Alat Sekolah",
+      "price": 2500,
+      "art": "sharpener",
+      "color": "#e8eaff",
+      "sku": "KSC-029",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-030",
+      "name": "Krayon",
+      "category": "Alat Sekolah",
+      "price": 8000,
+      "art": "crayons",
+      "color": "#fff0df",
+      "sku": "KSC-030",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-031",
+      "name": "Spidol",
+      "category": "Alat Sekolah",
+      "price": 4000,
+      "art": "marker",
+      "color": "#e6f4f6",
+      "sku": "KSC-031",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-032",
+      "name": "Tas Sekolah",
+      "category": "Alat Sekolah",
+      "price": 45000,
+      "art": "backpack",
+      "color": "#e9e6ff",
+      "sku": "KSC-032",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-033",
+      "name": "Beras 5 kg",
+      "category": "Kebutuhan Pokok",
+      "price": 60000,
+      "art": "rice",
+      "color": "#e7f0e0",
+      "sku": "KSC-033",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-034",
+      "name": "Gula",
+      "category": "Kebutuhan Pokok",
+      "price": 14000,
+      "art": "sugar",
+      "color": "#ffeadf",
+      "sku": "KSC-034",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-035",
+      "name": "Minyak Goreng",
+      "category": "Kebutuhan Pokok",
+      "price": 18000,
+      "art": "oil",
+      "color": "#fff4cf",
+      "sku": "KSC-035",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-036",
+      "name": "Tepung",
+      "category": "Kebutuhan Pokok",
+      "price": 9000,
+      "art": "flour",
+      "color": "#f0e9de",
+      "sku": "KSC-036",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-037",
+      "name": "Garam",
+      "category": "Kebutuhan Pokok",
+      "price": 2500,
+      "art": "salt",
+      "color": "#e6f0fa",
+      "sku": "KSC-037",
+      "stock": 50
+    },
+    {
+      "id": "ksc-item-038",
+      "name": "Sabun",
+      "category": "Kebutuhan Pokok",
+      "price": 4500,
+      "art": "soap",
+      "color": "#e8e4ff",
+      "sku": "KSC-038",
+      "stock": 50
+    }
+  ],
+  "players": [
+    {
+      "id": "player-bima",
+      "name": "Bima",
+      "points": 840,
+      "stars": 16,
+      "scans": 23,
+      "transactions": 6,
+      "totalCorrect": 6,
+      "changeCorrect": 6,
+      "totalAttempts": 6,
+      "changeAttempts": 6,
+      "completedLevels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "buyerLists": 1
+    },
+    {
+      "id": "player-siti",
+      "name": "Siti",
+      "points": 100,
+      "stars": 1,
+      "scans": 8,
+      "transactions": 1,
+      "totalCorrect": 1,
+      "changeCorrect": 1,
+      "totalAttempts": 1,
+      "changeAttempts": 1,
+      "completedLevels": [],
+      "buyerLists": 0
+    }
+  ],
+  "activePlayer": "player-siti",
+  "transactions": [
+    {
+      "id": "144ade41-3ac9-4a31-a193-12e14a0ff2fb",
+      "number": "KSC-261202-4D259",
+      "date": "2026-12-02T13:26:34.625Z",
+      "playerId": "player-siti",
+      "player": "Siti",
+      "mode": "roleplay",
+      "level": 5,
+      "items": [
+        {
+          "productId": "ksc-item-025",
+          "name": "Buku Tulis Hebat",
+          "price": 5500,
+          "qty": 2,
+          "art": "notebook"
+        },
+        {
+          "productId": "ksc-item-026",
+          "name": "Pensil",
+          "price": 2000,
+          "qty": 3,
+          "art": "pencil"
+        }
+      ],
+      "total": 17000,
+      "received": 20000,
+      "change": 3000,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 90
+    },
+    {
+      "id": "9b24962a-3f36-491c-bf73-44744be43c3f",
+      "number": "KSC-261202-6132E",
+      "date": "2026-12-02T13:26:19.146Z",
+      "playerId": "player-bima",
+      "player": "Bima",
+      "mode": "challenge",
+      "level": 5,
+      "items": [
+        {
+          "productId": "ksc-item-020",
+          "name": "Mobil-mobilan",
+          "price": 15000,
+          "qty": 1,
+          "art": "car"
+        },
+        {
+          "productId": "ksc-item-010",
+          "name": "Susu",
+          "price": 6000,
+          "qty": 1,
+          "art": "milk"
+        },
+        {
+          "productId": "ksc-item-017",
+          "name": "Apel",
+          "price": 4000,
+          "qty": 1,
+          "art": "apple"
+        }
+      ],
+      "total": 25000,
+      "received": 50000,
+      "change": 25000,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 150
+    },
+    {
+      "id": "6da97e64-f418-4ec5-a551-d99c5b5efde4",
+      "number": "KSC-261202-FC589",
+      "date": "2026-12-02T13:26:17.445Z",
+      "playerId": "player-bima",
+      "player": "Bima",
+      "mode": "challenge",
+      "level": 4,
+      "items": [
+        {
+          "productId": "ksc-item-001",
+          "name": "Roti",
+          "price": 5000,
+          "qty": 1,
+          "art": "bread"
+        },
+        {
+          "productId": "ksc-item-010",
+          "name": "Susu",
+          "price": 6000,
+          "qty": 1,
+          "art": "milk"
+        }
+      ],
+      "total": 11000,
+      "received": 20000,
+      "change": 9000,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 140
+    },
+    {
+      "id": "6aa667f8-a6da-49c4-9492-45774b950561",
+      "number": "KSC-261202-58E6A",
+      "date": "2026-12-02T13:26:15.506Z",
+      "playerId": "player-bima",
+      "player": "Bima",
+      "mode": "challenge",
+      "level": 3,
+      "items": [
+        {
+          "productId": "ksc-item-004",
+          "name": "Permen",
+          "price": 1000,
+          "qty": 1,
+          "art": "candy"
+        },
+        {
+          "productId": "ksc-item-027",
+          "name": "Penghapus",
+          "price": 1500,
+          "qty": 1,
+          "art": "eraser"
+        },
+        {
+          "productId": "ksc-item-026",
+          "name": "Pensil",
+          "price": 2000,
+          "qty": 1,
+          "art": "pencil"
+        },
+        {
+          "productId": "ksc-item-006",
+          "name": "Telur",
+          "price": 2000,
+          "qty": 1,
+          "art": "eggs"
+        },
+        {
+          "productId": "ksc-item-015",
+          "name": "Tomat",
+          "price": 2000,
+          "qty": 1,
+          "art": "tomato"
+        }
+      ],
+      "total": 8500,
+      "received": 10000,
+      "change": 1500,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 170
+    },
+    {
+      "id": "d1cdb31a-8806-4eb4-8bfa-99ff1c3cc9b6",
+      "number": "KSC-261202-E06EA",
+      "date": "2026-12-02T13:26:12.731Z",
+      "playerId": "player-bima",
+      "player": "Bima",
+      "mode": "challenge",
+      "level": 2,
+      "items": [
+        {
+          "productId": "ksc-item-025",
+          "name": "Buku Tulis",
+          "price": 5000,
+          "qty": 2,
+          "art": "notebook"
+        },
+        {
+          "productId": "ksc-item-026",
+          "name": "Pensil",
+          "price": 2000,
+          "qty": 3,
+          "art": "pencil"
+        }
+      ],
+      "total": 16000,
+      "received": 20000,
+      "change": 4000,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 140
+    },
+    {
+      "id": "8fee8ac2-4a14-4a26-ba53-1188560cfcf8",
+      "number": "KSC-261202-843BD",
+      "date": "2026-12-02T13:26:10.758Z",
+      "playerId": "player-bima",
+      "player": "Bima",
+      "mode": "challenge",
+      "level": 1,
+      "items": [
+        {
+          "productId": "ksc-item-004",
+          "name": "Permen",
+          "price": 1000,
+          "qty": 1,
+          "art": "candy"
+        },
+        {
+          "productId": "ksc-item-026",
+          "name": "Pensil",
+          "price": 2000,
+          "qty": 1,
+          "art": "pencil"
+        }
+      ],
+      "total": 3000,
+      "received": 3000,
+      "change": 0,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 140
+    },
+    {
+      "id": "2e572cc9-f790-4539-99ff-f280ce59888e",
+      "number": "KSC-261202-51E40",
+      "date": "2026-12-02T13:26:07.346Z",
+      "playerId": "player-bima",
+      "player": "Bima",
+      "mode": "free",
+      "level": 1,
+      "items": [
+        {
+          "productId": "ksc-item-025",
+          "name": "Buku Tulis",
+          "price": 5000,
+          "qty": 2,
+          "art": "notebook"
+        },
+        {
+          "productId": "ksc-item-026",
+          "name": "Pensil",
+          "price": 2000,
+          "qty": 3,
+          "art": "pencil"
+        },
+        {
+          "productId": "ksc-item-027",
+          "name": "Penghapus",
+          "price": 1500,
+          "qty": 1,
+          "art": "eraser"
+        }
+      ],
+      "total": 17500,
+      "received": 20000,
+      "change": 2500,
+      "totalCorrect": true,
+      "changeCorrect": true,
+      "totalAttempted": true,
+      "changeAttempted": true,
+      "points": 100
+    }
+  ],
+  "cart": [
+    {
+      "productId": "ksc-item-025",
+      "qty": 3
+    }
+  ],
+  "rewarded": [
+    "ksc-item-025"
+  ],
+  "shoppingList": [],
+  "activeOrder": null,
+  "mode": "roleplay",
+  "level": 5,
+  "missionIndex": 1,
+  "settings": {
+    "sound": false,
+    "volume": 0.2,
+    "animations": true,
+    "quiz": true,
+    "difficulty": 5,
+    "receiptWidth": "58",
+    "storeName": "Toko Pelangi",
+    "teacherPin": "5678"
+  }
+}
